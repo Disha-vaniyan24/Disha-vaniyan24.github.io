@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disha | Data Analytics Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    header p { color: #cbd5e1; max-width: 650px; margin: 0 auto 1.2rem; }
+    .links a {
+      display: inline-block;
+      margin: 0.25rem;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    main { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.25rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+    .card h2 { font-size: 1.4rem; margin-bottom: 0.4rem; }
+    .tags { margin-bottom: 1rem; }
+    .tag {
+      display: inline-block;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      margin: 0.2rem 0.2rem 0 0;
+    }
+    ul { margin: 0.75rem 0 1.25rem 1.25rem; color: var(--muted); }
+    ul li { margin-bottom: 0.35rem; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .caption { font-size: 0.8rem; color: var(--muted); text-align: center; margin-top: 0.3rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.55rem 1.1rem;
+      background: #0f172a;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn:hover { background: var(--accent); }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Disha</h1>
+    <p>Aspiring Data Analyst specializing in Python, SQL, Microsoft Excel, and Power BI dashboards.</p>
+    <div class="links">
+      <a href="https://github.com/Disha-vaniyan24" target="_blank">GitHub Profile</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Global Airbnb Performance Dashboard</h2>
+      <div class="tags">
+        <span class="tag">Power BI</span>
+        <span class="tag">DAX</span>
+        <span class="tag">Data Visualization</span>
+      </div>
+      <p>Interactive 3-page Power BI dashboard (Overview, Ratings, and Reviews) analyzing global Airbnb listing performance, host trust signals, and seasonal review trends across major cities.</p>
+      <ul>
+        <li><strong>66.9% of hosts</strong> are fully verified (profile picture + government ID).</li>
+        <li><strong>98.8% of reviewers</strong> submit 3 or fewer reviews, highlighting casual/one-time travelers.</li>
+        <li>Review volume peaks between <strong>April and August</strong> in Paris and Rome.</li>
+      </ul>
+      <div class="gallery">
+        <div>
+          <a href="https://raw.githubusercontent.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard/main/1_Overview.png" target="_blank">
+            <img src="https://raw.githubusercontent.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard/main/1_Overview.png" alt="Airbnb Overview Dashboard" />
+          </a>
+          <div class="caption">1. Overview</div>
+        </div>
+        <div>
+          <a href="https://raw.githubusercontent.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard/main/2_Ratings.png" target="_blank">
+            <img src="https://raw.githubusercontent.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard/main/2_Ratings.png" alt="Airbnb Ratings Dashboard" />
+          </a>
+          <div class="caption">2. Ratings</div>
+        </div>
+        <div>
+          <a href="https://raw.githubusercontent.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard/main/3_Reviews.png" target="_blank">
+            <img src="https://raw.githubusercontent.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard/main/3_Reviews.png" alt="Airbnb Reviews Dashboard" />
+          </a>
+          <div class="caption">3. Reviews</div>
+        </div>
+      </div>
+      <a class="btn" href="https://github.com/Disha-vaniyan24/global-airbnb-powerbi-dashboard" target="_blank">View Repository on GitHub &rarr;</a>
+    </section>
+
+    <section class="card">
+      <h2>Vendor Performance &amp; Inventory Optimization Analytics</h2>
+      <div class="tags">
+        <span class="tag">Python (Pandas, NumPy)</span>
+        <span class="tag">SQL (SQLite)</span>
+        <span class="tag">Power BI &amp; DAX</span>
+      </div>
+      <p>End-to-end data pipeline and analytics dashboard evaluating vendor profitability, sales concentration, and inventory turnover.</p>
+      <ul>
+        <li><strong>$441.41M</strong> in total sales, <strong>$307.34M</strong> in purchases, and <strong>$134.07M</strong> in gross profit (<strong>38.72%</strong> margin).</li>
+        <li><strong>Top 10 vendors</strong> drive <strong>65.7%</strong> of total purchase contribution.</li>
+        <li>Identified <strong>$2.71M</strong> in unsold inventory capital and isolated low-turnover vendors (<strong>0.615–0.766</strong> turnover).</li>
+      </ul>
+      <a class="btn" href="https://github.com/Disha-vaniyan24/vendor-performance-analytics" target="_blank">View Code &amp; Analysis on GitHub &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Disha &middot; Hosted on GitHub Pages
+  </footer>
+</body>
+</html>
